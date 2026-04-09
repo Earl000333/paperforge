@@ -1,44 +1,48 @@
-# AI 科研写作与专利转写知识库
+# PaperForge
 
-![项目头图](assets/banner.svg)
+![PaperForge](assets/banner.svg)
 
-> 把零散 prompt，整理成可以直接检索、复用、迁移、发布的中文科研写作知识库。
+> A cool-looking but genuinely usable knowledge base for AI research writing, agent-native prompts, and paper-to-patent rewriting.
+>
+> 一个面向科研写作、Agent 技能复用、论文转专利的中文知识库项目。
 
 ![Prompt Library](https://img.shields.io/badge/Prompt-18-blue)
 ![Skills](https://img.shields.io/badge/SKILL.md-13-orange)
-![Knowledge Base](https://img.shields.io/badge/Docs-4-green)
-![Patent Rewrite](https://img.shields.io/badge/Patent-Ready-red)
+![Docs](https://img.shields.io/badge/Docs-4-green)
+![Paper to Patent](https://img.shields.io/badge/Paper--to--Patent-Ready-red)
 
-## 项目定位
+## 为什么叫 PaperForge
 
-这个仓库面向三类真实需求：
+`PaperForge` 的意思不是“又一个 Prompt 集合”，而是把科研写作过程里真正高频、可复用、可迁移的能力锻造成一套资产：
 
-| 人群 | 典型痛点 | 你会在这里找到什么 |
-| --- | --- | --- |
-| 论文作者 | Prompt 散落在聊天记录里，复用困难 | 分类清晰的 Prompt 模板库 |
-| AI Agent 用户 | 想在 Codex、Claude、Cursor 中长期复用能力 | 可直接迁移的 `SKILL.md` 技能目录 |
-| 论文转专利写作者 | 不知道如何把论文语言改写成专利语言 | 单独拆出的“论文转专利”模板与方法说明 |
+- 你可以直接复制 Prompt 使用。
+- 你可以把它们迁移成 Codex / Claude / Cursor 的 Skill。
+- 你可以继续把论文语言改写成专利语言。
 
-## 这次重构做了什么
+## 核心定位
+
+| 方向 | 你会得到什么 |
+| --- | --- |
+| 科研写作 | 翻译、润色、逻辑检查、实验分析、Reviewer 审视 |
+| Agent 复用 | 可迁移的 `SKILL.md` 目录，适合 Codex / Claude / Cursor |
+| 知识产权转写 | 新增论文转专利模块，把贡献表达重组为技术方案表达 |
+
+## 这次重构完成了什么
 
 1. 把单文件 README 拆成 `docs/ + prompts/ + skills/ + assets/` 四层结构。
-2. 把核心 Prompt 拆成独立文件，便于收藏、二次改写、单独引用。
-3. 新增“论文转专利”模块，覆盖技术方案抽取、权利要求重写、专利写作风格迁移。
-4. 把高频 Prompt 改造成适合 Codex / Claude / Cursor 的 `SKILL.md` 风格。
-5. 重写首页信息架构，增加结构树、流程图、导航表、视觉资产与使用说明。
+2. 把高频 Prompt 拆成独立文件，便于检索、收藏、引用和迭代。
+3. 新增“论文转专利”模块，覆盖技术问题、技术方案、技术效果、实施方式和权利要求草案方向。
+4. 把高频能力改造成 Agent 可长期复用的 `SKILL.md`。
+5. 重写首页，加入结构树、流程图、导航表和视觉资产，提升公开仓库的第一眼观感。
 
-## 仓库地图
+## 仓库结构
 
 ![知识库地图](assets/prompt-map.svg)
 
 ```text
-awesome-ai-research-writing-main
-├─ assets/                        # 首页视觉资产与流程图
+PaperForge
+├─ assets/                        # 头图、流程图、知识库地图
 ├─ docs/                          # 中文知识库说明文档
-│  ├─ knowledge-base.md
-│  ├─ paper-to-patent-guide.md
-│  ├─ skill-adoption.md
-│  └─ structure-tree.md
 ├─ prompts/                       # 独立 Prompt 文件
 │  ├─ 01-translation/
 │  ├─ 02-revision/
@@ -46,56 +50,53 @@ awesome-ai-research-writing-main
 │  ├─ 04-visuals/
 │  ├─ 05-strategy/
 │  └─ 06-patent/
-├─ skills/                        # 适配 Agent 的 SKILL.md 技能包
-│  ├─ paper-zh-to-en/
-│  ├─ paper-polish-en/
-│  ├─ paper-reviewer-audit/
-│  └─ paper-to-patent/
+├─ skills/                        # Agent 可复用的 SKILL.md
 ├─ images/                        # 原项目截图与配图
-└─ NOTICE.md                      # 来源与公开发布注意事项
+└─ NOTICE.md                      # 来源与再发布说明
 ```
 
 ## 使用路径
 
 ```mermaid
 flowchart LR
-    A["原始材料<br/>论文草稿 / 结果 / 图表"] --> B["prompts/<br/>直接复制模板"]
-    A --> C["skills/<br/>在 Agent 中长期复用"]
+    A["草稿 / 结果 / 图表 / 论文"] --> B["prompts/<br/>复制即用"]
+    A --> C["skills/<br/>给 Agent 长期复用"]
     B --> D["论文写作产出"]
     C --> D
-    D --> E["专利转写模块<br/>paper-to-patent"]
-    E --> F["专利摘要 / 背景技术 / 具体实施方式 / 权利要求草案"]
+    D --> E["paper-to-patent<br/>专利转写"]
+    E --> F["技术问题 / 方案 / 效果 / 权利要求草案"]
 ```
 
-## 快速开始
+## 快速导航
 
-### 路径 1：直接复制 Prompt
+### 1. 直接复制 Prompt
 
-进入 [prompts/README.md](prompts/README.md)，按场景挑选模板：
+进入 [prompts/README.md](prompts/README.md)：
 
 - 翻译：中转英、英转中、中转中
 - 改写：缩写、扩写、英文润色、中文润色、逻辑检查、去 AI 味
 - 分析：实验分析、Reviewer 视角审查
-- 可视化：论文架构图、实验绘图推荐、图表标题生成
+- 可视化：论文架构图、绘图推荐、图表标题
 - 转化：论文转专利
 
-### 路径 2：直接迁移 Skill
+### 2. 直接迁移 Skill
 
-进入 [skills/README.md](skills/README.md)，把对应技能目录复制到你的 Agent 环境：
+进入 [skills/README.md](skills/README.md)：
 
-| 工具 | 推荐位置 |
+| 工具 | 建议位置 |
 | --- | --- |
 | Codex | `~/.codex/skills/<skill-name>/SKILL.md` |
 | Claude Code | `.claude/skills/<skill-name>/SKILL.md` |
-| Cursor | `.cursor/skills/<skill-name>/SKILL.md` 或其兼容技能目录 |
+| Cursor | `.cursor/skills/<skill-name>/SKILL.md` 或兼容目录 |
 
-### 路径 3：先读知识库，再挑模板
+### 3. 先读文档再用
 
-如果你是第一次接触这套体系，建议先读：
+如果你要系统理解这套结构，建议先看：
 
 1. [docs/knowledge-base.md](docs/knowledge-base.md)
 2. [docs/skill-adoption.md](docs/skill-adoption.md)
 3. [docs/paper-to-patent-guide.md](docs/paper-to-patent-guide.md)
+4. [docs/structure-tree.md](docs/structure-tree.md)
 
 ## Prompt 总表
 
@@ -132,8 +133,8 @@ flowchart LR
 | `paper-polish-en` | 英文论文深度润色 | [skills/paper-polish-en/SKILL.md](skills/paper-polish-en/SKILL.md) |
 | `paper-polish-zh` | 中文论文学术化润色 | [skills/paper-polish-zh/SKILL.md](skills/paper-polish-zh/SKILL.md) |
 | `paper-logic-check` | 检查论证链、实验闭环与表述跳跃 | [skills/paper-logic-check/SKILL.md](skills/paper-logic-check/SKILL.md) |
-| `paper-humanize-latex` | 消除英文 LaTeX 里的 AI 痕迹 | [skills/paper-humanize-latex/SKILL.md](skills/paper-humanize-latex/SKILL.md) |
-| `paper-humanize-word` | 消除中文 Word 正文里的 AI 痕迹 | [skills/paper-humanize-word/SKILL.md](skills/paper-humanize-word/SKILL.md) |
+| `paper-humanize-latex` | 消除英文 LaTeX 中的 AI 痕迹 | [skills/paper-humanize-latex/SKILL.md](skills/paper-humanize-latex/SKILL.md) |
+| `paper-humanize-word` | 消除中文 Word 正文中的 AI 痕迹 | [skills/paper-humanize-word/SKILL.md](skills/paper-humanize-word/SKILL.md) |
 | `paper-experiment-analysis` | 从实验结果提炼结论与叙述 | [skills/paper-experiment-analysis/SKILL.md](skills/paper-experiment-analysis/SKILL.md) |
 | `paper-reviewer-audit` | 用审稿人视角做全局审视 | [skills/paper-reviewer-audit/SKILL.md](skills/paper-reviewer-audit/SKILL.md) |
 | `paper-to-patent` | 从论文语言转成专利写作语言 | [skills/paper-to-patent/SKILL.md](skills/paper-to-patent/SKILL.md) |
@@ -141,8 +142,6 @@ flowchart LR
 ## 新增重点：论文转专利
 
 ![论文转专利流程图](assets/patent-flow.svg)
-
-新增模块不只是“把论文改写得更正式”，而是明确做下面几件事：
 
 | 论文信息 | 专利写作中的等价物 |
 | --- | --- |
@@ -153,15 +152,8 @@ flowchart LR
 | 实验结果 | 技术效果 |
 | 消融与对比 | 方案必要性与效果支撑 |
 
-你可以直接从 [prompts/06-patent/paper-to-patent.md](prompts/06-patent/paper-to-patent.md) 开始，也可以把 [skills/paper-to-patent/SKILL.md](skills/paper-to-patent/SKILL.md) 复制进 Agent 目录后长期复用。
+进入 [prompts/06-patent/paper-to-patent.md](prompts/06-patent/paper-to-patent.md) 可以直接开用；想长期固定在 Agent 里，就迁移 [skills/paper-to-patent/SKILL.md](skills/paper-to-patent/SKILL.md)。
 
-## 推荐阅读顺序
+## 来源与公开发布说明
 
-1. [docs/knowledge-base.md](docs/knowledge-base.md)：看清整个知识库怎么分层。
-2. [prompts/README.md](prompts/README.md)：按任务挑 Prompt。
-3. [skills/README.md](skills/README.md)：按 Agent 生态挑 Skill。
-4. [docs/paper-to-patent-guide.md](docs/paper-to-patent-guide.md)：如果你要做论文转专利，先看这里。
-
-## 公开发布前提示
-
-这个目录最初内容来自公开仓库 `Leey21/awesome-ai-research-writing` 的本地副本重构版本，并加入了新的结构化拆分、知识库文档、专利模块与技能化改造。请在公开发布前先阅读 [NOTICE.md](NOTICE.md)，确认来源、署名与再发布风险。
+这个目录最初内容来自公开仓库 `Leey21/awesome-ai-research-writing` 的本地副本重构版本，并加入了新的结构化拆分、知识库文档、专利模块与技能化改造。公开发布前请先阅读 [NOTICE.md](NOTICE.md)。
