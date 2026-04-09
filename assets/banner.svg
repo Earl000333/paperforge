@@ -1,0 +1,36 @@
+<svg width="1280" height="640" viewBox="0 0 1280 640" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="640" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0F172A"/>
+      <stop offset="0.45" stop-color="#133B5C"/>
+      <stop offset="1" stop-color="#1F6E8C"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#F8FAFC" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#F8FAFC" stop-opacity="0.05"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="640" rx="28" fill="url(#bg)"/>
+  <circle cx="1045" cy="112" r="172" fill="#F59E0B" fill-opacity="0.12"/>
+  <circle cx="1190" cy="515" r="210" fill="#22C55E" fill-opacity="0.08"/>
+  <circle cx="190" cy="74" r="148" fill="#38BDF8" fill-opacity="0.10"/>
+  <rect x="64" y="70" width="534" height="500" rx="30" fill="url(#card)" stroke="#E2E8F0" stroke-opacity="0.18"/>
+  <text x="104" y="168" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="24">AI Research Writing Knowledge Base</text>
+  <text x="104" y="246" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="58" font-weight="700">科研写作 Prompt</text>
+  <text x="104" y="320" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="58" font-weight="700">与 Agent Skills</text>
+  <text x="104" y="394" fill="#FDE68A" font-family="Segoe UI, Arial, sans-serif" font-size="52" font-weight="700">再加一层专利转写</text>
+  <text x="104" y="464" fill="#CBD5E1" font-family="Segoe UI, Arial, sans-serif" font-size="24">从 Prompt 模板，到长期可复用的 SKILL.md，再到论文转专利。</text>
+  <rect x="716" y="96" width="456" height="106" rx="22" fill="#F8FAFC" fill-opacity="0.10"/>
+  <rect x="716" y="232" width="456" height="106" rx="22" fill="#F8FAFC" fill-opacity="0.10"/>
+  <rect x="716" y="368" width="456" height="106" rx="22" fill="#F8FAFC" fill-opacity="0.10"/>
+  <text x="760" y="146" fill="#FDE68A" font-family="Segoe UI, Arial, sans-serif" font-size="22">01</text>
+  <text x="820" y="146" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="700">Prompt Library</text>
+  <text x="820" y="178" fill="#CBD5E1" font-family="Segoe UI, Arial, sans-serif" font-size="20">翻译、润色、逻辑、分析、图表、策略</text>
+  <text x="760" y="282" fill="#86EFAC" font-family="Segoe UI, Arial, sans-serif" font-size="22">02</text>
+  <text x="820" y="282" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="700">Skill Packs</text>
+  <text x="820" y="314" fill="#CBD5E1" font-family="Segoe UI, Arial, sans-serif" font-size="20">Codex / Claude / Cursor 可迁移的 SKILL.md</text>
+  <text x="760" y="418" fill="#FCA5A5" font-family="Segoe UI, Arial, sans-serif" font-size="22">03</text>
+  <text x="820" y="418" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="700">Paper to Patent</text>
+  <text x="820" y="450" fill="#CBD5E1" font-family="Segoe UI, Arial, sans-serif" font-size="20">从研究论文抽取技术问题、方案、效果与权利要求草案</text>
+  <text x="66" y="610" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="18">Structured for reading, reuse, and publication.</text>
+</svg>

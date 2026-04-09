@@ -1,0 +1,36 @@
+<svg width="1280" height="760" viewBox="0 0 1280 760" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1280" height="760" rx="28" fill="#F8FAFC"/>
+  <text x="72" y="92" fill="#0F172A" font-family="Segoe UI, Arial, sans-serif" font-size="40" font-weight="700">知识库地图</text>
+  <text x="72" y="130" fill="#475569" font-family="Segoe UI, Arial, sans-serif" font-size="22">按任务流组织，而不是按一长串 README 顺序堆叠。</text>
+  <rect x="70" y="182" width="350" height="210" rx="24" fill="#DBEAFE"/>
+  <rect x="464" y="182" width="350" height="210" rx="24" fill="#DCFCE7"/>
+  <rect x="858" y="182" width="350" height="210" rx="24" fill="#FCE7F3"/>
+  <rect x="70" y="428" width="350" height="210" rx="24" fill="#FEF3C7"/>
+  <rect x="464" y="428" width="350" height="210" rx="24" fill="#E0E7FF"/>
+  <rect x="858" y="428" width="350" height="210" rx="24" fill="#FEE2E2"/>
+  <text x="104" y="236" fill="#1D4ED8" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="700">01 Translation</text>
+  <text x="104" y="278" fill="#1E293B" font-family="Segoe UI, Arial, sans-serif" font-size="22">中转英</text>
+  <text x="104" y="312" fill="#1E293B" font-family="Segoe UI, Arial, sans-serif" font-size="22">英转中</text>
+  <text x="104" y="346" fill="#1E293B" font-family="Segoe UI, Arial, sans-serif" font-size="22">中转中</text>
+  <text x="498" y="236" fill="#15803D" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="700">02 Revision</text>
+  <text x="498" y="278" fill="#1E293B" font-family="Segoe UI, Arial, sans-serif" font-size="22">缩写 / 扩写</text>
+  <text x="498" y="312" fill="#1E293B" font-family="Segoe UI, Arial, sans-serif" font-size="22">英文润色 / 中文润色</text>
+  <text x="498" y="346" fill="#1E293B" font-family="Segoe UI, Arial, sans-serif" font-size="22">逻辑检查 / 去 AI 味</text>
+  <text x="892" y="236" fill="#BE185D" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="700">03 Analysis</text>
+  <text x="892" y="278" fill="#1E293B" font-family="Segoe UI, Arial, sans-serif" font-size="22">实验分析</text>
+  <text x="892" y="312" fill="#1E293B" font-family="Segoe UI, Arial, sans-serif" font-size="22">Reviewer 视角审查</text>
+  <text x="892" y="346" fill="#1E293B" font-family="Segoe UI, Arial, sans-serif" font-size="22">结论与风险提炼</text>
+  <text x="104" y="482" fill="#B45309" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="700">04 Visuals</text>
+  <text x="104" y="524" fill="#1E293B" font-family="Segoe UI, Arial, sans-serif" font-size="22">论文架构图</text>
+  <text x="104" y="558" fill="#1E293B" font-family="Segoe UI, Arial, sans-serif" font-size="22">绘图推荐</text>
+  <text x="104" y="592" fill="#1E293B" font-family="Segoe UI, Arial, sans-serif" font-size="22">图标题 / 表标题</text>
+  <text x="498" y="482" fill="#4338CA" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="700">05 Strategy</text>
+  <text x="498" y="524" fill="#1E293B" font-family="Segoe UI, Arial, sans-serif" font-size="22">模型选择</text>
+  <text x="498" y="558" fill="#1E293B" font-family="Segoe UI, Arial, sans-serif" font-size="22">工作流搭配</text>
+  <text x="498" y="592" fill="#1E293B" font-family="Segoe UI, Arial, sans-serif" font-size="22">Prompt 与 Skill 的边界</text>
+  <text x="892" y="482" fill="#B91C1C" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="700">06 Patent</text>
+  <text x="892" y="524" fill="#1E293B" font-family="Segoe UI, Arial, sans-serif" font-size="22">论文转专利</text>
+  <text x="892" y="558" fill="#1E293B" font-family="Segoe UI, Arial, sans-serif" font-size="22">技术问题 / 方案 / 效果</text>
+  <text x="892" y="592" fill="#1E293B" font-family="Segoe UI, Arial, sans-serif" font-size="22">实施方式 / 权利要求草案</text>
+  <text x="72" y="702" fill="#64748B" font-family="Segoe UI, Arial, sans-serif" font-size="18">Prompt 给人直接复制，Skill 给 Agent 长期复用，Patent 模块负责把论文写作能力迁移到知识产权表达。</text>
+</svg>
