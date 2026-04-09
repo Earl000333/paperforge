@@ -4,7 +4,7 @@
 
 把中文科研草稿转换成适合论文正文使用的英文 LaTeX 段落。
 
-## 输入建议
+## 输入字段
 
 - 中文草稿
 - 所属章节，例如 Introduction / Method / Experiments

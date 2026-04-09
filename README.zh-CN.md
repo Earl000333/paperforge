@@ -4,15 +4,15 @@
 
 [English](README.md) | **简体中文**
 
-PaperForge 是一个面向 AI 科研写作、Agent 技能复用、论文转专利写作的双语项目。它把 Prompt 模板、`SKILL.md` 技能包、写作说明文档和视觉资产组织成一套清晰、可检索、可迁移、可扩展的结构。
+PaperForge 是一个面向 AI 科研写作、Agent 技能复用、论文转专利写作的双语仓库。项目将 Prompt 模板、`SKILL.md` 技能包、写作文档和视觉资产组织为一套便于浏览、复用与扩展的结构。
 
-## 项目覆盖内容
+## 内容范围
 
-| 方向 | 你会得到什么 |
+| 方向 | 内容 |
 | --- | --- |
 | 科研写作 | 翻译、改写、润色、逻辑检查、实验分析、Reviewer 视角审查 |
 | Agent 复用 | 面向 Codex、Claude Code、Cursor 的 `SKILL.md` 技能包 |
-| 专利写作 | 从论文内容抽取技术问题、技术方案、实施方式与权利要求草案方向 |
+| 专利写作 | 技术问题抽取、技术方案组织、实施方式撰写与权利要求草案方向 |
 
 ## 仓库结构
 
@@ -31,14 +31,15 @@ PaperForge
 │  └─ 06-patent/
 ├─ skills/                        # Agent 可复用的 SKILL.md
 ├─ images/                        # 配图与截图
-└─ README.md / README.zh-CN.md   # 双语 README
+├─ README.md
+└─ README.zh-CN.md
 ```
 
-## 从哪里开始
+## 入口
 
-### 1. Prompt 模板库
+### Prompt 模板库
 
-打开 [prompts/README.md](prompts/README.md)，可以按任务快速选择模板：
+[prompts/README.md](prompts/README.md)
 
 - 中英互译与中文学术改写
 - 缩写、扩写、英文润色、中文润色
@@ -47,19 +48,17 @@ PaperForge
 - 图、表、架构图相关写作
 - 论文转专利写作
 
-### 2. Skill 技能包
+### Skill 技能包
 
-打开 [skills/README.md](skills/README.md)，把对应 Skill 目录复制到你的 Agent 环境。
+[skills/README.md](skills/README.md)
 
-| 工具 | 建议位置 |
+| 工具 | 目录位置 |
 | --- | --- |
 | Codex | `~/.codex/skills/<skill-name>/SKILL.md` |
 | Claude Code | `.claude/skills/<skill-name>/SKILL.md` |
 | Cursor | `.cursor/skills/<skill-name>/SKILL.md` 或兼容目录 |
 
-### 3. 文档与方法说明
-
-如果你想先理解整体结构和方法设计，可以先读：
+### 文档
 
 1. [docs/knowledge-base.md](docs/knowledge-base.md)
 2. [docs/skill-adoption.md](docs/skill-adoption.md)
@@ -120,4 +119,6 @@ PaperForge
 | 实验结果 | 技术效果 |
 | 对比分析 | 方案边界与可行性支撑 |
 
-你可以从 [prompts/06-patent/paper-to-patent.md](prompts/06-patent/paper-to-patent.md) 直接开始，也可以将 [skills/paper-to-patent/SKILL.md](skills/paper-to-patent/SKILL.md) 迁移到你的 Agent 环境中长期复用。
+Prompt 入口： [prompts/06-patent/paper-to-patent.md](prompts/06-patent/paper-to-patent.md)
+
+Skill 入口： [skills/paper-to-patent/SKILL.md](skills/paper-to-patent/SKILL.md)

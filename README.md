@@ -4,15 +4,15 @@
 
 **English** | [简体中文](README.zh-CN.md)
 
-PaperForge is a bilingual project for AI research writing, reusable agent-native prompt workflows, and paper-to-patent drafting. It organizes prompt templates, `SKILL.md` packs, writing guides, and visual assets into a clean structure that is easy to browse, reuse, and extend.
+PaperForge is a bilingual repository for AI research writing, reusable agent-native prompt workflows, and paper-to-patent drafting. The project organizes prompt templates, `SKILL.md` packs, writing guides, and visual assets into a structure designed for browsing, reuse, and extension.
 
-## What It Covers
+## Scope
 
-| Area | What You Get |
+| Area | Contents |
 | --- | --- |
 | Research Writing | Translation, rewriting, polishing, logic checking, experiment analysis, reviewer-style auditing |
 | Agent Reuse | `SKILL.md` packages for Codex, Claude Code, and Cursor |
-| Patent Drafting | Paper-to-patent workflows for technical problem extraction, solution framing, implementation writing, and claim-seed drafting |
+| Patent Drafting | Technical problem extraction, solution framing, implementation writing, and claim-seed drafting |
 
 ## Repository Structure
 
@@ -31,14 +31,15 @@ PaperForge
 │  └─ 06-patent/
 ├─ skills/                        # Reusable SKILL.md packs for agents
 ├─ images/                        # Supporting images and screenshots
-└─ README.zh-CN.md               # Chinese README
+├─ README.md
+└─ README.zh-CN.md
 ```
 
-## Start Here
+## Entry Points
 
 ### Prompt Library
 
-Open [prompts/README.md](prompts/README.md) to browse templates for:
+[prompts/README.md](prompts/README.md)
 
 - translation between Chinese and English
 - academic rewriting and polishing
@@ -49,17 +50,15 @@ Open [prompts/README.md](prompts/README.md) to browse templates for:
 
 ### Skill Packs
 
-Open [skills/README.md](skills/README.md) to reuse the project in agent environments.
+[skills/README.md](skills/README.md)
 
-| Tool | Suggested Path |
+| Tool | Directory |
 | --- | --- |
 | Codex | `~/.codex/skills/<skill-name>/SKILL.md` |
 | Claude Code | `.claude/skills/<skill-name>/SKILL.md` |
 | Cursor | `.cursor/skills/<skill-name>/SKILL.md` or a compatible skills directory |
 
-### Writing Guides
-
-Read the docs first if you want the full structure and method design:
+### Documentation
 
 1. [docs/knowledge-base.md](docs/knowledge-base.md)
 2. [docs/skill-adoption.md](docs/skill-adoption.md)
@@ -120,4 +119,6 @@ Read the docs first if you want the full structure and method design:
 | Experimental outcome | Technical effect |
 | Comparative analysis | Support for scope and utility |
 
-Start from [prompts/06-patent/paper-to-patent.md](prompts/06-patent/paper-to-patent.md) for direct prompt usage, or reuse [skills/paper-to-patent/SKILL.md](skills/paper-to-patent/SKILL.md) in your agent environment.
+Direct prompt entry: [prompts/06-patent/paper-to-patent.md](prompts/06-patent/paper-to-patent.md)
+
+Reusable skill entry: [skills/paper-to-patent/SKILL.md](skills/paper-to-patent/SKILL.md)
