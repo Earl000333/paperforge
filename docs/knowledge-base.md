@@ -42,7 +42,7 @@
 
 | 场景 | 建议操作 |
 | --- | --- |
-| 只想添加一个 Prompt | 直接在 `prompts/` 新增文件，并在 `prompts/README.md` 登记 |
+| 只想添加一个 Prompt | 直接在 `prompts/` 添加文件，并在 `prompts/README.md` 登记 |
 | 某个 Prompt 已经稳定复用 | 再抽象成 `skills/<name>/SKILL.md` |
 | 想增加一类方法论说明 | 放到 `docs/`，不要塞回首页 |
 | 想增强首页视觉效果 | 添加 `assets/*.svg`，由 README 引用 |
