@@ -1,6 +1,6 @@
 # PaperForge
 
-![PaperForge](assets/banner.svg)
+![PaperForge](assets/banner.png)
 
 [English](README.md) | **简体中文**
 
