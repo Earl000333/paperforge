@@ -2,158 +2,122 @@
 
 ![PaperForge](assets/banner.svg)
 
-> A cool-looking but genuinely usable knowledge base for AI research writing, agent-native prompts, and paper-to-patent rewriting.
->
-> 一个面向科研写作、Agent 技能复用、论文转专利的中文知识库项目。
+**English** | [简体中文](README.zh-CN.md)
 
-![Prompt Library](https://img.shields.io/badge/Prompt-18-blue)
-![Skills](https://img.shields.io/badge/SKILL.md-13-orange)
-![Docs](https://img.shields.io/badge/Docs-4-green)
-![Paper to Patent](https://img.shields.io/badge/Paper--to--Patent-Ready-red)
+PaperForge is a bilingual project for AI research writing, reusable agent-native prompt workflows, and paper-to-patent drafting. It organizes prompt templates, `SKILL.md` packs, writing guides, and visual assets into a clean structure that is easy to browse, reuse, and extend.
 
-## 为什么叫 PaperForge
+## What It Covers
 
-`PaperForge` 的意思不是“又一个 Prompt 集合”，而是把科研写作过程里真正高频、可复用、可迁移的能力锻造成一套资产：
-
-- 你可以直接复制 Prompt 使用。
-- 你可以把它们迁移成 Codex / Claude / Cursor 的 Skill。
-- 你可以继续把论文语言改写成专利语言。
-
-## 核心定位
-
-| 方向 | 你会得到什么 |
+| Area | What You Get |
 | --- | --- |
-| 科研写作 | 翻译、润色、逻辑检查、实验分析、Reviewer 审视 |
-| Agent 复用 | 可迁移的 `SKILL.md` 目录，适合 Codex / Claude / Cursor |
-| 知识产权转写 | 新增论文转专利模块，把贡献表达重组为技术方案表达 |
+| Research Writing | Translation, rewriting, polishing, logic checking, experiment analysis, reviewer-style auditing |
+| Agent Reuse | `SKILL.md` packages for Codex, Claude Code, and Cursor |
+| Patent Drafting | Paper-to-patent workflows for technical problem extraction, solution framing, implementation writing, and claim-seed drafting |
 
-## 这次重构完成了什么
+## Repository Structure
 
-1. 把单文件 README 拆成 `docs/ + prompts/ + skills/ + assets/` 四层结构。
-2. 把高频 Prompt 拆成独立文件，便于检索、收藏、引用和迭代。
-3. 新增“论文转专利”模块，覆盖技术问题、技术方案、技术效果、实施方式和权利要求草案方向。
-4. 把高频能力改造成 Agent 可长期复用的 `SKILL.md`。
-5. 重写首页，加入结构树、流程图、导航表和视觉资产，提升公开仓库的第一眼观感。
-
-## 仓库结构
-
-![知识库地图](assets/prompt-map.svg)
+![Knowledge Map](assets/prompt-map.svg)
 
 ```text
 PaperForge
-├─ assets/                        # 头图、流程图、知识库地图
-├─ docs/                          # 中文知识库说明文档
-├─ prompts/                       # 独立 Prompt 文件
+├─ assets/                        # Banner, maps, and visual diagrams
+├─ docs/                          # Guides and structure docs
+├─ prompts/                       # Standalone prompt templates
 │  ├─ 01-translation/
 │  ├─ 02-revision/
 │  ├─ 03-analysis/
 │  ├─ 04-visuals/
 │  ├─ 05-strategy/
 │  └─ 06-patent/
-├─ skills/                        # Agent 可复用的 SKILL.md
-├─ images/                        # 原项目截图与配图
-└─ NOTICE.md                      # 来源与再发布说明
+├─ skills/                        # Reusable SKILL.md packs for agents
+├─ images/                        # Supporting images and screenshots
+└─ README.zh-CN.md               # Chinese README
 ```
 
-## 使用路径
+## Start Here
 
-```mermaid
-flowchart LR
-    A["草稿 / 结果 / 图表 / 论文"] --> B["prompts/<br/>复制即用"]
-    A --> C["skills/<br/>给 Agent 长期复用"]
-    B --> D["论文写作产出"]
-    C --> D
-    D --> E["paper-to-patent<br/>专利转写"]
-    E --> F["技术问题 / 方案 / 效果 / 权利要求草案"]
-```
+### Prompt Library
 
-## 快速导航
+Open [prompts/README.md](prompts/README.md) to browse templates for:
 
-### 1. 直接复制 Prompt
+- translation between Chinese and English
+- academic rewriting and polishing
+- logic review and de-AI rewriting
+- experiment analysis and reviewer-style auditing
+- figure, table, and architecture-diagram writing
+- paper-to-patent drafting
 
-进入 [prompts/README.md](prompts/README.md)：
+### Skill Packs
 
-- 翻译：中转英、英转中、中转中
-- 改写：缩写、扩写、英文润色、中文润色、逻辑检查、去 AI 味
-- 分析：实验分析、Reviewer 视角审查
-- 可视化：论文架构图、绘图推荐、图表标题
-- 转化：论文转专利
+Open [skills/README.md](skills/README.md) to reuse the project in agent environments.
 
-### 2. 直接迁移 Skill
-
-进入 [skills/README.md](skills/README.md)：
-
-| 工具 | 建议位置 |
+| Tool | Suggested Path |
 | --- | --- |
 | Codex | `~/.codex/skills/<skill-name>/SKILL.md` |
 | Claude Code | `.claude/skills/<skill-name>/SKILL.md` |
-| Cursor | `.cursor/skills/<skill-name>/SKILL.md` 或兼容目录 |
+| Cursor | `.cursor/skills/<skill-name>/SKILL.md` or a compatible skills directory |
 
-### 3. 先读文档再用
+### Writing Guides
 
-如果你要系统理解这套结构，建议先看：
+Read the docs first if you want the full structure and method design:
 
 1. [docs/knowledge-base.md](docs/knowledge-base.md)
 2. [docs/skill-adoption.md](docs/skill-adoption.md)
 3. [docs/paper-to-patent-guide.md](docs/paper-to-patent-guide.md)
 4. [docs/structure-tree.md](docs/structure-tree.md)
 
-## Prompt 总表
+## Prompt Index
 
-| 类别 | 模块 | 文件 |
+| Category | Module | File |
 | --- | --- | --- |
-| 翻译 | 中转英 | [prompts/01-translation/zh-to-en.md](prompts/01-translation/zh-to-en.md) |
-| 翻译 | 英转中 | [prompts/01-translation/en-to-zh.md](prompts/01-translation/en-to-zh.md) |
-| 翻译 | 中转中 | [prompts/02-revision/zh-to-zh-academic-rewrite.md](prompts/02-revision/zh-to-zh-academic-rewrite.md) |
-| 改写 | 缩写 | [prompts/02-revision/shorten.md](prompts/02-revision/shorten.md) |
-| 改写 | 扩写 | [prompts/02-revision/expand.md](prompts/02-revision/expand.md) |
-| 改写 | 英文润色 | [prompts/02-revision/english-polish.md](prompts/02-revision/english-polish.md) |
-| 改写 | 中文润色 | [prompts/02-revision/chinese-polish.md](prompts/02-revision/chinese-polish.md) |
-| 改写 | 逻辑检查 | [prompts/02-revision/logic-check.md](prompts/02-revision/logic-check.md) |
-| 改写 | 去 AI 味（LaTeX 英文） | [prompts/02-revision/de-ai-latex.md](prompts/02-revision/de-ai-latex.md) |
-| 改写 | 去 AI 味（Word 中文） | [prompts/02-revision/de-ai-word.md](prompts/02-revision/de-ai-word.md) |
-| 分析 | 实验分析 | [prompts/03-analysis/experiment-analysis.md](prompts/03-analysis/experiment-analysis.md) |
-| 分析 | Reviewer 视角审查 | [prompts/03-analysis/reviewer-audit.md](prompts/03-analysis/reviewer-audit.md) |
-| 可视化 | 论文架构图 | [prompts/04-visuals/paper-architecture-diagram.md](prompts/04-visuals/paper-architecture-diagram.md) |
-| 可视化 | 实验绘图推荐 | [prompts/04-visuals/experiment-figure-recommendation.md](prompts/04-visuals/experiment-figure-recommendation.md) |
-| 可视化 | 图标题生成 | [prompts/04-visuals/figure-caption.md](prompts/04-visuals/figure-caption.md) |
-| 可视化 | 表标题生成 | [prompts/04-visuals/table-caption.md](prompts/04-visuals/table-caption.md) |
-| 策略 | 模型选择 | [prompts/05-strategy/model-selection.md](prompts/05-strategy/model-selection.md) |
-| 专利 | 论文转专利 | [prompts/06-patent/paper-to-patent.md](prompts/06-patent/paper-to-patent.md) |
+| Translation | Chinese to English | [prompts/01-translation/zh-to-en.md](prompts/01-translation/zh-to-en.md) |
+| Translation | English to Chinese | [prompts/01-translation/en-to-zh.md](prompts/01-translation/en-to-zh.md) |
+| Translation | Chinese to academic Chinese | [prompts/02-revision/zh-to-zh-academic-rewrite.md](prompts/02-revision/zh-to-zh-academic-rewrite.md) |
+| Revision | Shorten | [prompts/02-revision/shorten.md](prompts/02-revision/shorten.md) |
+| Revision | Expand | [prompts/02-revision/expand.md](prompts/02-revision/expand.md) |
+| Revision | English polish | [prompts/02-revision/english-polish.md](prompts/02-revision/english-polish.md) |
+| Revision | Chinese polish | [prompts/02-revision/chinese-polish.md](prompts/02-revision/chinese-polish.md) |
+| Revision | Logic check | [prompts/02-revision/logic-check.md](prompts/02-revision/logic-check.md) |
+| Revision | De-AI (LaTeX English) | [prompts/02-revision/de-ai-latex.md](prompts/02-revision/de-ai-latex.md) |
+| Revision | De-AI (Word Chinese) | [prompts/02-revision/de-ai-word.md](prompts/02-revision/de-ai-word.md) |
+| Analysis | Experiment analysis | [prompts/03-analysis/experiment-analysis.md](prompts/03-analysis/experiment-analysis.md) |
+| Analysis | Reviewer audit | [prompts/03-analysis/reviewer-audit.md](prompts/03-analysis/reviewer-audit.md) |
+| Visuals | Paper architecture diagram | [prompts/04-visuals/paper-architecture-diagram.md](prompts/04-visuals/paper-architecture-diagram.md) |
+| Visuals | Figure recommendation | [prompts/04-visuals/experiment-figure-recommendation.md](prompts/04-visuals/experiment-figure-recommendation.md) |
+| Visuals | Figure caption | [prompts/04-visuals/figure-caption.md](prompts/04-visuals/figure-caption.md) |
+| Visuals | Table caption | [prompts/04-visuals/table-caption.md](prompts/04-visuals/table-caption.md) |
+| Strategy | Model selection | [prompts/05-strategy/model-selection.md](prompts/05-strategy/model-selection.md) |
+| Patent | Paper to patent | [prompts/06-patent/paper-to-patent.md](prompts/06-patent/paper-to-patent.md) |
 
-## Skill 总表
+## Skill Index
 
-| Skill 名称 | 用途 | 目录 |
+| Skill | Purpose | File |
 | --- | --- | --- |
-| `paper-zh-to-en` | 中文科研草稿转英文论文 LaTeX | [skills/paper-zh-to-en/SKILL.md](skills/paper-zh-to-en/SKILL.md) |
-| `paper-en-to-zh` | 英文论文片段直译为中文 | [skills/paper-en-to-zh/SKILL.md](skills/paper-en-to-zh/SKILL.md) |
-| `paper-zh-rewrite` | 中文草稿改写为规范论文段落 | [skills/paper-zh-rewrite/SKILL.md](skills/paper-zh-rewrite/SKILL.md) |
-| `paper-shorten` | 段落压缩与减字 | [skills/paper-shorten/SKILL.md](skills/paper-shorten/SKILL.md) |
-| `paper-expand` | 段落扩写与逻辑补全 | [skills/paper-expand/SKILL.md](skills/paper-expand/SKILL.md) |
-| `paper-polish-en` | 英文论文深度润色 | [skills/paper-polish-en/SKILL.md](skills/paper-polish-en/SKILL.md) |
-| `paper-polish-zh` | 中文论文学术化润色 | [skills/paper-polish-zh/SKILL.md](skills/paper-polish-zh/SKILL.md) |
-| `paper-logic-check` | 检查论证链、实验闭环与表述跳跃 | [skills/paper-logic-check/SKILL.md](skills/paper-logic-check/SKILL.md) |
-| `paper-humanize-latex` | 消除英文 LaTeX 中的 AI 痕迹 | [skills/paper-humanize-latex/SKILL.md](skills/paper-humanize-latex/SKILL.md) |
-| `paper-humanize-word` | 消除中文 Word 正文中的 AI 痕迹 | [skills/paper-humanize-word/SKILL.md](skills/paper-humanize-word/SKILL.md) |
-| `paper-experiment-analysis` | 从实验结果提炼结论与叙述 | [skills/paper-experiment-analysis/SKILL.md](skills/paper-experiment-analysis/SKILL.md) |
-| `paper-reviewer-audit` | 用审稿人视角做全局审视 | [skills/paper-reviewer-audit/SKILL.md](skills/paper-reviewer-audit/SKILL.md) |
-| `paper-to-patent` | 从论文语言转成专利写作语言 | [skills/paper-to-patent/SKILL.md](skills/paper-to-patent/SKILL.md) |
+| `paper-zh-to-en` | Convert Chinese research drafts into English LaTeX | [skills/paper-zh-to-en/SKILL.md](skills/paper-zh-to-en/SKILL.md) |
+| `paper-en-to-zh` | Directly translate English paper text into Chinese | [skills/paper-en-to-zh/SKILL.md](skills/paper-en-to-zh/SKILL.md) |
+| `paper-zh-rewrite` | Rewrite rough Chinese notes into academic Chinese prose | [skills/paper-zh-rewrite/SKILL.md](skills/paper-zh-rewrite/SKILL.md) |
+| `paper-shorten` | Compress English paper text with minimal semantic loss | [skills/paper-shorten/SKILL.md](skills/paper-shorten/SKILL.md) |
+| `paper-expand` | Expand sparse English academic text with stronger logic | [skills/paper-expand/SKILL.md](skills/paper-expand/SKILL.md) |
+| `paper-polish-en` | Deep polish for English paper writing | [skills/paper-polish-en/SKILL.md](skills/paper-polish-en/SKILL.md) |
+| `paper-polish-zh` | Formal polish for Chinese paper writing | [skills/paper-polish-zh/SKILL.md](skills/paper-polish-zh/SKILL.md) |
+| `paper-logic-check` | Audit logical gaps and evidence chains | [skills/paper-logic-check/SKILL.md](skills/paper-logic-check/SKILL.md) |
+| `paper-humanize-latex` | Remove obvious AI traces from English LaTeX | [skills/paper-humanize-latex/SKILL.md](skills/paper-humanize-latex/SKILL.md) |
+| `paper-humanize-word` | Remove obvious AI traces from Chinese Word prose | [skills/paper-humanize-word/SKILL.md](skills/paper-humanize-word/SKILL.md) |
+| `paper-experiment-analysis` | Turn result tables into paper-ready analysis text | [skills/paper-experiment-analysis/SKILL.md](skills/paper-experiment-analysis/SKILL.md) |
+| `paper-reviewer-audit` | Review a paper like a conference reviewer | [skills/paper-reviewer-audit/SKILL.md](skills/paper-reviewer-audit/SKILL.md) |
+| `paper-to-patent` | Turn paper content into patent-oriented technical writing | [skills/paper-to-patent/SKILL.md](skills/paper-to-patent/SKILL.md) |
 
-## 新增重点：论文转专利
+## Paper-to-Patent Module
 
-![论文转专利流程图](assets/patent-flow.svg)
+![Paper to Patent Flow](assets/patent-flow.svg)
 
-| 论文信息 | 专利写作中的等价物 |
+| In a Paper | In Patent-Oriented Writing |
 | --- | --- |
-| 研究问题 | 要解决的技术问题 |
-| 方法创新点 | 发明构思 / 技术方案 |
-| 模块结构 | 系统组成 / 装置单元 |
-| 算法流程 | 方法步骤 |
-| 实验结果 | 技术效果 |
-| 消融与对比 | 方案必要性与效果支撑 |
+| Research problem | Technical problem |
+| Contribution | Technical solution |
+| Method modules | Device units or method steps |
+| Algorithm flow | Implementation procedure |
+| Experimental outcome | Technical effect |
+| Comparative analysis | Support for scope and utility |
 
-进入 [prompts/06-patent/paper-to-patent.md](prompts/06-patent/paper-to-patent.md) 可以直接开用；想长期固定在 Agent 里，就迁移 [skills/paper-to-patent/SKILL.md](skills/paper-to-patent/SKILL.md)。
-
-## 来源与公开发布说明
-
-这个目录最初内容来自公开仓库 `Leey21/awesome-ai-research-writing` 的本地副本重构版本，并加入了新的结构化拆分、知识库文档、专利模块与技能化改造。公开发布前请先阅读 [NOTICE.md](NOTICE.md)。
+Start from [prompts/06-patent/paper-to-patent.md](prompts/06-patent/paper-to-patent.md) for direct prompt usage, or reuse [skills/paper-to-patent/SKILL.md](skills/paper-to-patent/SKILL.md) in your agent environment.

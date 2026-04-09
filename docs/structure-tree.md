@@ -1,8 +1,9 @@
 # 仓库结构树
 
 ```text
-awesome-ai-research-writing-main
+PaperForge
 ├─ README.md
+├─ README.zh-CN.md
 ├─ NOTICE.md
 ├─ assets/
 │  ├─ banner.svg
